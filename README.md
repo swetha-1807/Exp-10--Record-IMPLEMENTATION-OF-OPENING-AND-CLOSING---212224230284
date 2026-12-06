@@ -66,7 +66,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 image = np.zeros((500, 500, 3), dtype=np.uint8)
 font = cv2.FONT_HERSHEY_SIMPLEX
-cv2.putText(image, 'Open and Close', (100, 250), font, 1, (255, 255, 255), 2, cv2.LINE_AA)
+cv2.putText(image, 'SWETHA K', (100, 250), font, 1, (255, 255, 255), 2, cv2.LINE_AA)
 kernel = np.ones((3, 3), np.uint8)
 plt.imshow(cv2.cvtColor(image, cv2.COLOR_BGR2RGB))  
 plt.title("Input Image with Text")
@@ -85,17 +85,20 @@ plt.axis('off')
 
 ## Original Image
 
-<img width="540" height="425" alt="image" src="https://github.com/user-attachments/assets/3ad3763f-5ac0-4a24-ae06-31eda7223625" />
+
+<img width="542" height="425" alt="image" src="https://github.com/user-attachments/assets/21db5ed5-ac58-4990-ab29-0a6fe074b00f" />
 
 
 ## Opening Operation
 
-<img width="537" height="425" alt="image" src="https://github.com/user-attachments/assets/442e2ff9-2a76-4ef2-9d52-073ee5e9d938" />
+<img width="548" height="425" alt="image" src="https://github.com/user-attachments/assets/ca187000-5c16-474f-befc-9ed66cdda4e6" />
+
 
 
 ## Closing Operation
 
-<img width="542" height="430" alt="image" src="https://github.com/user-attachments/assets/4d4b6847-143a-485c-ac15-96e32b941828" />
+<img width="567" height="432" alt="image" src="https://github.com/user-attachments/assets/ed7f4dd4-3837-4acb-b0a8-362c8f94beee" />
+
 
 
 ## Result
